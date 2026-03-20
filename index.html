@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dorset College | Excellence in Academic Curatorship</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-surface": "#1a1c1c",
+              "inverse-on-surface": "#f1f1f1",
+              "on-tertiary-fixed-variant": "#3c475a",
+              "surface-variant": "#e2e2e2",
+              "surface-dim": "#dadada",
+              "primary": "#000d42",
+              "secondary-container": "#e5e2e1",
+              "surface-bright": "#f9f9f9",
+              "on-tertiary-fixed": "#111c2c",
+              "primary-container": "#14235c",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e2e2e2",
+              "on-tertiary-container": "#8590a5",
+              "secondary-fixed-dim": "#c8c6c5",
+              "surface-container-lowest": "#ffffff",
+              "surface-tint": "#4d5b96",
+              "inverse-surface": "#2f3131",
+              "surface-container-high": "#e8e8e8",
+              "on-secondary-container": "#656464",
+              "on-error": "#ffffff",
+              "surface-container": "#eeeeee",
+              "on-primary-container": "#7e8ccb",
+              "error-container": "#ffdad6",
+              "on-secondary-fixed-variant": "#474646",
+              "tertiary-container": "#1e293a",
+              "inverse-primary": "#b8c4ff",
+              "primary-fixed-dim": "#b8c4ff",
+              "outline": "#767681",
+              "on-tertiary": "#ffffff",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed": "#d8e3fa",
+              "on-error-container": "#93000a",
+              "on-secondary-fixed": "#1c1b1b",
+              "secondary": "#5f5e5e",
+              "on-primary-fixed-variant": "#35437d",
+              "on-primary-fixed": "#04154f",
+              "background": "#f9f9f9",
+              "secondary-fixed": "#e5e2e1",
+              "outline-variant": "#c6c5d1",
+              "tertiary": "#091425",
+              "on-surface-variant": "#454650",
+              "surface": "#f9f9f9",
+              "error": "#ba1a1a",
+              "primary-fixed": "#dde1ff",
+              "tertiary-fixed-dim": "#bcc7dd",
+              "surface-container-low": "#f3f3f3",
+              "on-background": "#1a1c1c"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-effect {
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-white">
+<!-- TopNavBar Shell -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-lg shadow-[0_20px_40px_rgba(0,13,66,0.06)]">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-serif font-bold text-[#000d42] dark:text-white tracking-tighter">Dorset College</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#14235C] dark:hover:text-white transition-colors font-['Noto_Serif'] font-semibold tracking-tight" href="#">Admissions</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#14235C] dark:hover:text-white transition-colors font-['Noto_Serif'] font-semibold tracking-tight" href="#">Programs</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#14235C] dark:hover:text-white transition-colors font-['Noto_Serif'] font-semibold tracking-tight" href="#">Research</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#14235C] dark:hover:text-white transition-colors font-['Noto_Serif'] font-semibold tracking-tight" href="#">Faculty</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#14235C] dark:hover:text-white transition-colors font-['Noto_Serif'] font-semibold tracking-tight" href="#">Campus Life</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-surface-container px-4 py-2 rounded-md">
+<span class="material-symbols-outlined text-on-surface-variant text-sm" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-32 font-label" placeholder="Search Programs" type="text"/>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-white px-6 py-2.5 rounded-md font-label font-semibold scale-95 active:scale-90 transition-transform shadow-lg">
+                    Apply Now
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden bg-primary-container">
+<div class="absolute inset-0 z-0">
+<img alt="Classic University Architecture" class="w-full h-full object-cover opacity-40 mix-blend-overlay" data-alt="Stately stone academic building with arched windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4WIdv8IvCQ8XIl6fDxoCvUBp3_23wDn0wEs9aR5SzZO9B9fULMA-leiesSAc_dsGDS3MfT5MoktyqFLn0GzL4haUUuCbROKzc4OJXsi1cBj9t3XDZbIrcsmzvoU9QpnmoSX0VpdfzYDNizfkq-lEGpYFtjd311p_fIdeAihOIjtnu3MktuiT-kaU6Ky9KfrzYDEW8AclKmQMkW-RB7HfzHwTp6VZ_2iZ9nK3ARnXhJg0i9ObgMu1Y6apTTYywlXBzPe288u7TKWgu"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-screen-2xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-8">
+<span class="inline-block text-on-primary-container font-label uppercase tracking-[0.2em] text-xs mb-6 font-semibold">ESTABLISHED 1892</span>
+<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl text-white font-bold leading-[1.05] tracking-tight mb-8">
+                        The Future of <br/><span class="italic font-light text-primary-fixed">Academic Integrity.</span>
+</h1>
+<p class="font-body text-lg md:text-xl text-slate-300 max-w-2xl leading-relaxed mb-10">
+                        Nurturing intellectual curiosity and professional mastery through a curated educational experience designed for the global vanguard.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-white text-primary px-8 py-4 rounded-md font-label font-bold hover:bg-surface-bright transition-all shadow-xl">
+                            Explore Curriculum
+                        </button>
+<button class="border border-white/30 text-white px-8 py-4 rounded-md font-label font-bold glass-effect hover:bg-white/10 transition-all">
+                            Request Prospectus
+                        </button>
+</div>
+</div>
+</div>
+<!-- Asymmetric Floating Stat -->
+<div class="absolute bottom-12 right-12 hidden xl:block">
+<div class="glass-effect bg-white/5 border border-white/10 p-8 rounded-md max-w-xs">
+<div class="text-primary-fixed text-4xl font-headline font-bold mb-2">94%</div>
+<div class="text-white font-label text-sm uppercase tracking-wider opacity-80">Graduate Placement within 6 Months</div>
+</div>
+</div>
+</section>
+<!-- Programs Bento Grid -->
+<section class="py-32 px-8 max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-20">
+<div class="max-w-xl">
+<h2 class="font-headline text-4xl md:text-5xl font-semibold mb-6 text-primary">Academic Curatorship</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed">Our programs are not just courses; they are meticulously structured journeys toward mastery in specific intellectual domains.</p>
+</div>
+<a class="text-primary font-label font-semibold border-b-2 border-primary/20 hover:border-primary transition-all pb-1 mt-4 md:mt-0" href="#">View All Departments</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[800px]">
+<!-- Main Featured Program -->
+<div class="md:col-span-7 relative group overflow-hidden rounded-md bg-surface-container-low">
+<img alt="Advanced Laboratory" class="absolute inset-0 w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 opacity-30" data-alt="Students collaborating in a high-tech modern laboratory environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEmXI00c2sdhaF7C3cJjNLTXQWP5lc4NRucmGXuw_-kDpcSeJrGsWka-5j5EDpOJ9LbqZJpUHKVna78pkenbL14wzRAnf8LFX9l93nyI_cOmixqdD8XXZtRGOQ9nMZ9DqYGjzYtJKzgkydFeuAODO_5PL_QkTU3inFONHnTPook-AXVegX8yO7Obb30pPG29mkavrcpK6vylkAfIbjExR2ofmcIypo9tPsciYRe3Wxr7xCGiiKpoqqCAtRtdUyhKsQ7rmPq-n7mP2k"/>
+<div class="relative p-12 h-full flex flex-col justify-end">
+<span class="text-xs font-label uppercase tracking-widest text-primary font-bold mb-4">Faculty of Science</span>
+<h3 class="text-3xl font-headline font-bold mb-4 text-primary">Advanced Computational Research</h3>
+<p class="text-on-surface-variant max-w-sm mb-8">Pioneering the intersection of algorithmic theory and molecular biology for sustainable futures.</p>
+<button class="w-fit text-primary font-label font-bold flex items-center gap-2 group/btn">
+                            Learn More <span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Secondary Program -->
+<div class="md:col-span-5 bg-primary-container p-12 flex flex-col justify-center rounded-md text-white">
+<span class="material-symbols-outlined text-primary-fixed text-4xl mb-8" data-icon="account_balance">account_balance</span>
+<h3 class="text-3xl font-headline font-bold mb-4">Institutional Jurisprudence</h3>
+<p class="text-primary-fixed/70 mb-8 leading-relaxed">Deep dive into the legal frameworks of global governance and ethical international law.</p>
+<div class="h-[1px] w-full bg-white/10 mb-8"></div>
+<ul class="space-y-4 font-label text-sm">
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-primary-fixed rounded-full"></span> International Arbitration</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-primary-fixed rounded-full"></span> Human Rights Advocacy</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-primary-fixed rounded-full"></span> Policy Development</li>
+</ul>
+</div>
+<!-- Tertiary Program -->
+<div class="md:col-span-5 bg-white p-12 border border-surface-container-high rounded-md flex flex-col justify-between">
+<div>
+<h3 class="text-2xl font-headline font-bold text-primary mb-4">Liberal Arts &amp; Philosophy</h3>
+<p class="text-on-surface-variant">Exploring the roots of human thought to navigate contemporary cultural challenges.</p>
+</div>
+<div class="mt-8 flex items-center justify-between">
+<div class="flex -space-x-3">
+<img alt="Faculty member" class="h-10 w-10 rounded-full border-2 border-white object-cover" data-alt="Portrait of a university professor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiOyAXWh9C_M4oMxiAfbkhoUiOsfSW3qHLo0U6a1jBXX9uGUGbYuZZW3OX2XBpp7xoLblriE3aeNgzyZVvpVK3nmUj5wmS0flQZuOVFEk0Kliv8o1qD9lTrqFLvxNGA9IJ7LFjy9uYffP6_tqAfIWUXva2EcMkTplFRtlYgqUhQSDavggrRNaCfuuyrVuqSWDVJlE_tHZsNMQFfurEwNZ3tbRS8BiCwjFRa0jJlCIYvfhU3cx6nUOcv7NvVtWMbI1yMa5KrkxCOlrN"/>
+<img alt="Faculty member" class="h-10 w-10 rounded-full border-2 border-white object-cover" data-alt="Portrait of a female scholar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNqIhANXhH6OT4IzW00GyglWVe3FIRE5ztMvOXqLNHnEBe1unLo3hi2CQoUuJpol-QFZU94yq2sbPW6Bq5-TzUs0_3vNwsN1wfduW2fdZ6nBakhF06RVpsKnI_AwLFFAjNWEoozNINZVCVHb3OuHXFOY-H2M55h186V6ski_d9IjE09O0xI7Zg9l07SMDThl_3CwuLvdCS9OIw26xd3HqYyTT2Ay3Ud0_j2GpxV0tMROwUlFPmtnqNJr14f9nS4NasZs0khTJOdIQ8"/>
+<div class="h-10 w-10 rounded-full border-2 border-white bg-surface-container flex items-center justify-center text-[10px] font-bold">+12</div>
+</div>
+<span class="text-xs font-label text-on-surface-variant uppercase tracking-wider">Expert Faculty</span>
+</div>
+</div>
+<!-- Small Callout -->
+<div class="md:col-span-7 bg-surface-container-low p-12 flex items-center rounded-md">
+<div class="grid grid-cols-2 gap-8 w-full">
+<div>
+<div class="text-4xl font-headline font-bold text-primary mb-1">20:1</div>
+<div class="text-xs font-label uppercase tracking-widest text-on-surface-variant">Student Ratio</div>
+</div>
+<div>
+<div class="text-4xl font-headline font-bold text-primary mb-1">150+</div>
+<div class="text-xs font-label uppercase tracking-widest text-on-surface-variant">Global Partners</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Research Highlights -->
+<section class="bg-surface-container-lowest py-32 overflow-hidden">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div class="relative">
+<div class="aspect-[4/5] overflow-hidden rounded-md shadow-2xl">
+<img alt="Academic Excellence" class="w-full h-full object-cover" data-alt="Scholarly individual in professional attire analyzing data in a library" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm-8VWAncIsby76qAcZ5kFEEYPIOhk_YTylUP9jCEltxnZul4Skd-_DU25R6vppqMygkjEEat6ZkDtuUqHBRRdJ2vADvXgnE_lhoVoqbi1gqvHFMn8XBLrmIdAew0NmPijPfw_mnXVAj7bw_fWwAzgCgq4bxHvr0vtrs7uvJJJRZL7sFPYeWDcVUH_qxeH6qzrRE1qshZvLUzfxVEMLPIavVOy4STZh5l9GiYYDg9OI_BXflUI63z8Cqu-K8FJ35wNWJ-SSzSA1vIF"/>
+</div>
+<div class="absolute -bottom-10 -right-10 bg-primary p-10 text-white rounded-md hidden md:block max-w-xs shadow-2xl">
+<span class="material-symbols-outlined text-primary-fixed mb-4 text-3xl" data-icon="auto_awesome">auto_awesome</span>
+<h4 class="font-headline text-xl font-bold mb-2">Chancellor's Grant</h4>
+<p class="text-slate-400 text-sm leading-relaxed">Awarded to pioneering research in regenerative agriculture and resource management.</p>
+</div>
+</div>
+<div>
+<span class="font-label text-xs uppercase tracking-[0.2em] text-on-secondary-container font-bold mb-6 block">Innovation &amp; Legacy</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold text-primary mb-8 leading-tight">Where tradition informs <br/>modern discovery.</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-12">
+                            Dorset College serves as a sanctuary for intellectual exploration. Our faculty consists of leading practitioners and visionaries who guide students through the complexities of our changing world with rigorous methodology and creative intuition.
+                        </p>
+<div class="space-y-8">
+<div class="flex gap-6">
+<div class="bg-surface-container-high h-12 w-12 flex-shrink-0 flex items-center justify-center rounded-md">
+<span class="material-symbols-outlined text-primary" data-icon="microscope">magnification_small</span>
+</div>
+<div>
+<h5 class="font-headline text-xl font-bold text-primary mb-2">Bespoke Research Labs</h5>
+<p class="text-on-surface-variant text-sm">Access to state-of-the-art facilities designed for niche academic pursuits and high-level experimentation.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="bg-surface-container-high h-12 w-12 flex-shrink-0 flex items-center justify-center rounded-md">
+<span class="material-symbols-outlined text-primary" data-icon="public">public</span>
+</div>
+<div>
+<h5 class="font-headline text-xl font-bold text-primary mb-2">Global Scholar Exchange</h5>
+<p class="text-on-surface-variant text-sm">Residencies and collaborative programs with elite institutions across six continents.</p>
+</div>
+</div>
+</div>
+<button class="mt-16 text-primary font-label font-bold flex items-center gap-3 hover:gap-5 transition-all group">
+                            Explore our Faculty <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-32 px-8">
+<div class="max-w-screen-2xl mx-auto">
+<div class="bg-gradient-to-r from-primary to-primary-container rounded-md p-12 md:p-24 text-center relative overflow-hidden">
+<!-- Texture Overlay -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+<div class="relative z-10 max-w-3xl mx-auto">
+<h2 class="font-headline text-4xl md:text-6xl text-white font-bold mb-8">Begin your intellectual legacy.</h2>
+<p class="text-primary-fixed/80 text-xl mb-12">Applications for the Autumn intake are now open. Secure your place in a community defined by excellence.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-white text-primary px-10 py-5 rounded-md font-label font-bold text-lg hover:bg-surface-bright transition-all shadow-2xl">
+                                Start Application
+                            </button>
+<button class="bg-transparent border border-white/30 text-white px-10 py-5 rounded-md font-label font-bold text-lg hover:bg-white/5 transition-all">
+                                Schedule a Tour
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-[#000d42] dark:bg-black w-full pt-16 pb-8 border-t border-white/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 max-w-screen-2xl mx-auto">
+<div class="md:col-span-1">
+<div class="font-serif text-xl text-white mb-6">Dorset College</div>
+<p class="text-slate-400 font-['Inter'] text-sm tracking-wide leading-relaxed mb-8 opacity-80">
+                    A leading global institution dedicated to the preservation and advancement of knowledge across generations.
+                </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-white/50 hover:text-white cursor-pointer transition-colors" data-icon="language">language</span>
+<span class="material-symbols-outlined text-white/50 hover:text-white cursor-pointer transition-colors" data-icon="share">share</span>
+<span class="material-symbols-outlined text-white/50 hover:text-white cursor-pointer transition-colors" data-icon="school">school</span>
+</div>
+</div>
+<div>
+<h4 class="text-white font-label font-bold uppercase text-xs tracking-widest mb-6">Academic Portal</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-400 hover:text-white transition-colors font-['Inter'] text-sm tracking-wide hover:underline decoration-white/30 underline-offset-4" href="#">Admissions Policy</a></li>
+<li><a class="text-slate-400 hover:text-white transition-colors font-['Inter'] text-sm tracking-wide hover:underline decoration-white/30 underline-offset-4" href="#">Course Catalogue</a></li>
+<li><a class="text-slate-400 hover:text-white transition-colors font-['Inter'] text-sm tracking-wide hover:underline decoration-white/30 underline-offset-4" href="#">Scholarships</a></li>
+<li><a class="text-slate-400 hover:text-white transition-colors font-['Inter'] text-sm tracking-wide hover:underline decoration-white/30 underline-offset-4" href="#">Research Grants</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-label font-bold uppercase text-xs tracking-widest mb-6">Community</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-400 hover:text-white transition-colors font-['Inter'] text-sm tracking-wide hover:underline decoration-white/30 underline-offset-4" href="#">Alumni Association</a></li>
+<li><a class="text-slate-400 hover:text-white transition-colors font-['Inter'] text-sm tracking-wide hover:underline decoration-white/30 underline-offset-4" href="#">Campus Events</a></li>
+<li><a class="text-slate-400 hover:text-white transition-colors font-['Inter'] text-sm tracking-wide hover:underline decoration-white/30 underline-offset-4" href="#">Career Services</a></li>
+<li><a class="text-slate-400 hover:text-white transition-colors font-['Inter'] text-sm tracking-wide hover:underline decoration-white/30 underline-offset-4" href="#">Giving Back</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-label font-bold uppercase text-xs tracking-widest mb-6">Connect</h4>
+<address class="not-italic text-slate-400 font-['Inter'] text-sm tracking-wide leading-relaxed mb-6">
+                    1200 University Avenue<br/>
+                    Academic District<br/>
+                    support@dorset.edu
+                </address>
+<div class="p-4 bg-white/5 rounded-md border border-white/10">
+<p class="text-white text-xs font-bold mb-2">Join our Newsletter</p>
+<div class="flex">
+<input class="bg-transparent border-none text-xs w-full focus:ring-0 text-white placeholder:text-white/30" placeholder="Email" type="email"/>
+<button class="text-white"><span class="material-symbols-outlined text-sm" data-icon="send">send</span></button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-20 pt-8 border-t border-white/10 px-8 max-w-screen-2xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-slate-400 font-['Inter'] text-sm tracking-wide opacity-80">© 2024 Dorset College. Excellence in Academic Curatorship.</p>
+<div class="flex gap-8">
+<a class="text-slate-400 hover:text-white transition-colors font-['Inter'] text-sm tracking-wide" href="#">Privacy Policy</a>
+<a class="text-slate-400 hover:text-white transition-colors font-['Inter'] text-sm tracking-wide" href="#">Terms of Service</a>
+<a class="text-slate-400 hover:text-white transition-colors font-['Inter'] text-sm tracking-wide" href="#">Accessibility</a>
+<a class="text-slate-400 hover:text-white transition-colors font-['Inter'] text-sm tracking-wide" href="#">Contact Us</a>
+<a class="text-slate-400 hover:text-white transition-colors font-['Inter'] text-sm tracking-wide" href="#">Alumni</a>
+</div>
+</div>
+</footer>
+</body></html>
